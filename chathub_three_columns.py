@@ -282,7 +282,7 @@ def run_main(host, name):
                       font=("Consolas", 9))
     id_lbl.pack(side=tk.LEFT)
 
-    # Участники теперь постоянно находятся в правой колонке.
+    # Участники теперь постоянно находятся в правой колонке
 
     dm_banner = tk.Frame(chat, bg=DM_COLOR)
     dm_lbl = tk.Label(dm_banner, text="", bg=DM_COLOR, fg="#1e1e2e",
